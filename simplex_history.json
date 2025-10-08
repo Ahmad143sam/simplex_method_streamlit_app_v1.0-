@@ -1,0 +1,210 @@
+[
+  {
+    "timestamp": "2025-10-08T10:33:29.901797",
+    "objective": [
+      40.0,
+      30.0
+    ],
+    "constraints": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "rhs": [
+      12.0,
+      16.0
+    ],
+    "solution": [
+      12.0,
+      0.0
+    ],
+    "objective_value": 480.0,
+    "success": true,
+    "is_optimal": true,
+    "is_unbounded": false,
+    "is_infeasible": false,
+    "steps_count": 0,
+    "variables_count": 2,
+    "constraints_count": 2
+  },
+  {
+    "timestamp": "2025-10-08T10:35:44.373031",
+    "objective": [
+      40.0,
+      30.0
+    ],
+    "constraints": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "rhs": [
+      12.0,
+      16.0
+    ],
+    "solution": [
+      12.0,
+      0.0
+    ],
+    "objective_value": 480.0,
+    "success": true,
+    "is_optimal": true,
+    "is_unbounded": false,
+    "is_infeasible": false,
+    "steps_count": 0,
+    "variables_count": 2,
+    "constraints_count": 2
+  },
+  {
+    "timestamp": "2025-10-08T10:36:07.526901",
+    "objective": [
+      40.0,
+      30.0
+    ],
+    "constraints": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        1.0
+      ]
+    ],
+    "rhs": [
+      12.0,
+      16.0
+    ],
+    "solution": [
+      4.0,
+      8.0
+    ],
+    "objective_value": 400.0,
+    "success": true,
+    "is_optimal": true,
+    "is_unbounded": false,
+    "is_infeasible": false,
+    "steps_count": 0,
+    "variables_count": 2,
+    "constraints_count": 2
+  },
+  {
+    "timestamp": "2025-10-08T11:25:05.203359",
+    "objective": [
+      3.0,
+      4.0
+    ],
+    "constraints": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        4.0,
+        2.0
+      ]
+    ],
+    "rhs": [
+      4.0,
+      15.0,
+      20.0
+    ],
+    "solution": [
+      1.25,
+      7.5
+    ],
+    "objective_value": 33.75,
+    "success": true,
+    "is_optimal": true,
+    "is_unbounded": false,
+    "is_infeasible": false,
+    "steps_count": 0,
+    "variables_count": 2,
+    "constraints_count": 3
+  },
+  {
+    "timestamp": "2025-10-08T11:27:38.838824",
+    "objective": [
+      3.0,
+      5.0
+    ],
+    "constraints": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0
+      ],
+      [
+        4.0,
+        2.0
+      ]
+    ],
+    "rhs": [
+      4.0,
+      12.0,
+      18.0
+    ],
+    "solution": [
+      1.5,
+      6.0
+    ],
+    "objective_value": 34.5,
+    "success": true,
+    "is_optimal": true,
+    "is_unbounded": false,
+    "is_infeasible": false,
+    "steps_count": 0,
+    "variables_count": 2,
+    "constraints_count": 3
+  },
+  {
+    "timestamp": "2025-10-08T11:29:43.845538",
+    "objective": [
+      40.0,
+      30.0
+    ],
+    "constraints": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        1.0
+      ]
+    ],
+    "rhs": [
+      12.0,
+      16.0
+    ],
+    "solution": [
+      4.0,
+      8.0
+    ],
+    "objective_value": 400.0,
+    "success": true,
+    "is_optimal": true,
+    "is_unbounded": false,
+    "is_infeasible": false,
+    "steps_count": 0,
+    "variables_count": 2,
+    "constraints_count": 2
+  }
+]
